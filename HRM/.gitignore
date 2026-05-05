@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.venv
+venv/
+ENV/
+env/
+
+# Vite
+dist/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Build files
+*.egg-info/
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Lock files (optional - you can commit these)
+# bun.lockb
+# package-lock.json
+
+# Misc
+.cache/
+temp/
+tmp/
+
+# Models (if too large)
+# model/*.pkl
+
+# OS
+Thumbs.db
+.DS_Store
